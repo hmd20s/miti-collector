@@ -98,7 +98,7 @@ def write_outputs(configs, latencies, full_results, out_dir):
         rep.append(f"- {src} : {n}")
     rep.append("")
     rep.append("## ۱۰ کانفیگ سریع‌تر\n")
-    rep.append("| پینگ(ms) | پروتکل | نام | من source |")
+    rep.append("| پینگ(ms) | پروتکل | نام | منبع |")
     rep.append("|---|---|---|---|")
     for c in alive[:10]:
         nm = (c["name"] or "-")[:40].replace("|", "/")
