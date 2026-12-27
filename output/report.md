@@ -1,25 +1,25 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2026-12-27 12:29:07
+**زمان اجرا:** 2026-12-27 18:40:51
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **1245**
+- کل کانفیگ‌های یکتا: **1253**
 - زنده (پورت باز و پاسخگو): **712**
-- مرده/غیرقابل‌دسترس: **533**
+- مرده/غیرقابل‌دسترس: **541**
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vless` : 533
-- `ss` : 106
+- `vless` : 530
+- `ss` : 109
 - `vmess` : 57
 - `trojan` : 16
 
 ## بر اساس منبع
 
 - @Outline_Vpn : 741
-- @VmessProtocol : 348
-- @PrivateVPNs : 91
+- @VmessProtocol : 352
+- @PrivateVPNs : 95
 - @V2RayConfigs : 65
 
 ## ۱۰ کانفیگ سریع‌تر
@@ -27,15 +27,15 @@
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
 | 5 | vless | YFZ 672 @Outline_Vpn | @Outline_Vpn |
-| 5 | vmess | YFZ 758 @Outline_Vpn | @Outline_Vpn |
-| 5 | vmess | YFZ 399 @Outline_Vpn | @Outline_Vpn |
-| 5 | vless | YFZ 410 @Outline_Vpn | @Outline_Vpn |
-| 5 | vless | YFZ 458 @Outline_Vpn | @Outline_Vpn |
-| 5 | vless | YFZ 539 @Outline_Vpn | @Outline_Vpn |
-| 5 | vmess | YFZ 610 @Outline_Vpn | @Outline_Vpn |
-| 5 | vless | YFZ 206 @Outline_Vpn | @Outline_Vpn |
-| 5 | vless | YFZ 208 @Outline_Vpn | @Outline_Vpn |
-| 5 | vless | YFZ 213 @Outline_Vpn | @Outline_Vpn |
+| 5 | vless | YFZ 216 @Outline_Vpn | @Outline_Vpn |
+| 5 | vless | YFZ 148 @Outline_Vpn | @Outline_Vpn |
+| 5 | vless | @V2rayi_net | @V2RayConfigs |
+| 5 | vless | @V2rayi_net | @V2RayConfigs |
+| 5 | vless | - | @V2RayConfigs |
+| 6 | vmess | YFZ 758 @Outline_Vpn | @Outline_Vpn |
+| 6 | vmess | YFZ 399 @Outline_Vpn | @Outline_Vpn |
+| 6 | vmess | YFZ 350 @Outline_Vpn | @Outline_Vpn |
+| 6 | vless | Free x755 @Outline_Vpn | @Outline_Vpn |
 
 ## نکات استفاده
 
