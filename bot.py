@@ -25,8 +25,8 @@ import traceback
 
 import requests
 
-from main import collect_configs, write_outputs
-from tester import test_endpoints
+from main import collect_configs, merge_configs, write_outputs
+from tester import test_endpoints, full_test_with_xray, ensure_xray
 from tg_utils import HELP_TEXT, compose_message, tg_call, tg_send, tg_send_document
 
 DATA_DIR = "bot_data"
@@ -59,27 +59,59 @@ def save_subscribers(subs):
 
 # ---------------- اجرای pipeline ----------------
 
-def run_pipeline(channels, depth=3, workers=80):
-    """کل چرخه: جمع‌آوری، تست، نوشتن خروجی‌ها. خروجی: (stats, alive_sorted, output_dir)"""
+def run_pipeline(channels, depth=3, workers=80, xray_top=60):
+    """کل چرخه: جمع‌آوری (تلگرام + گیت‌هاب)، تست TCP، تست کامل Xray، نوشتن خروجی‌ها.
+    خروجی: (stats, alive_sorted, output_dir) — alive فقط کانفیگ‌های واقعاً کارکرده است"""
     configs = collect_configs(channels, depth=depth, mode="web")
-    print(f"[pipeline] {len(configs)} کانفیگ یکتا")
-    latencies = test_endpoints(configs, workers=workers, timeout=4.0)
-    out_dir = "output"
-    total, alive_n, dead_n = write_outputs(configs, latencies, {}, out_dir)
+    print(f"[pipeline] تلگرام: {len(configs)} کانفیگ یکتا")
 
-    alive = []
-    for c in configs:
-        ms = latencies.get((c["host"], int(c["port"])))
-        if ms is not None:
-            alive.append(dict(c, tcp_ms=ms))
-    alive.sort(key=lambda c: c["tcp_ms"])
+    # منابع اشتراک گیت‌هاب (با NO_GH=1 غیرفعال می‌شود)
+    if os.environ.get("NO_GH", "").lower() not in ("1", "true"):
+        from github_sources import fetch_gh_sources
+
+        ghc = fetch_gh_sources()
+        merged = merge_configs(configs, ghc)
+        print(f"[pipeline] گیت‌هاب: +{len(merged) - len(configs)} کانفیگ جدید")
+        configs = merged
+
+    print("[pipeline] تست TCP ...")
+    latencies = test_endpoints(configs, workers=workers, timeout=4.0)
+
+    # تست کامل با هسته Xray — روی بهترین‌ها بر اساس پینگ TCP
+    full_results = {}
+    xray_bin = ensure_xray("auto", "output")
+    if xray_bin:
+        candidates = sorted(
+            (c for c in configs if latencies.get((c["host"], int(c["port"]))) is not None),
+            key=lambda c: latencies[(c["host"], int(c["port"]))])[:xray_top]
+        print(f"[pipeline] تست کامل Xray روی {len(candidates)} کانفیگ برتر ...")
+        full_results = full_test_with_xray(candidates, xray_bin, workers=6)
+        ok = sum(1 for v in full_results.values() if v is not None)
+        print(f"[pipeline] تست کامل: {ok}/{len(candidates)} واقعاً پاس شد")
+
+    out_dir = "output"
+    total, alive_n, dead_n = write_outputs(configs, latencies, full_results, out_dir)
+
+    # لیست نهایی برای گزارش: اگر تست کامل اجرا شده فقط پاس‌شده‌ها، وگرنه TCP-زنده‌ها
+    if full_results:
+        alive = [dict(c, real_ms=full_results[c["link"]])
+                 for c in configs
+                 if c["link"] in full_results and full_results[c["link"]] is not None]
+        alive.sort(key=lambda c: c["real_ms"])
+    else:
+        alive = []
+        for c in configs:
+            ms = latencies.get((c["host"], int(c["port"])))
+            if ms is not None:
+                alive.append(dict(c, tcp_ms=ms))
+        alive.sort(key=lambda c: c["tcp_ms"])
 
     from tg_utils import build_stats
     stats = build_stats(alive, total)
     stats["sources"] = {}
     from collections import Counter
     stats["sources"] = dict(Counter(c.get("source", "-") for c in configs))
-    print(f"[pipeline] زنده: {alive_n} از {total}")
+    print(f"[pipeline] نهایی: {len(alive)} کانفیگ تاییدشده از {total}")
     return stats, alive, out_dir
 
 
@@ -140,7 +172,7 @@ class MitiBot:
             save_subscribers(self.subs)
             tg_send(self.token, chat_id, "گزارش‌های دوره‌ای برای شما لغو شد. با /start دوباره فعال کن.")
         elif low == "/latest":
-            tg_send(self.token, chat_id, "در حال جمع‌آوری و تست کانفیگ‌ها ... (حدود ۳۰ تا ۶۰ ثانیه)")
+            tg_send(self.token, chat_id, "در حال جمع‌آوری و تست کامل کانفیگ‌ها ... (۲ تا ۴ دقیقه)")
             try:
                 stats, alive, out_dir = self.ensure_fresh()
                 send_report(self.token, chat_id, stats, alive, out_dir)
