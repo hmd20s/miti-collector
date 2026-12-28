@@ -142,7 +142,7 @@ def write_outputs(configs, latencies, full_results, out_dir):
 
 def main():
     ap = argparse.ArgumentParser(description="Miti Collector - مرحله ۱ و ۲")
-    ap.add_argument("--channels", default="PrivateVPNs,Outline_Vpn,VmessProtocol,V2RayConfigs",
+    ap.add_argument("--channels", default="PrivateVPNs,Outline_Vpn,VmessProtocol,V2RayConfigs,prrofile_purple,V2rayNGX,v2rayngvpn,FreakConfig",
                     help="لیست کانال‌های تلگرام با کاما")
     ap.add_argument("--depth", type=int, default=2, help="تعداد صفحات قدیمی‌تر برای هر کانال (حالت وب)")
     ap.add_argument("--workers", type=int, default=60, help="تعداد اتصال هم‌زمان برای تست TCP")
