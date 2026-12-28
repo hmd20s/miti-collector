@@ -1,44 +1,43 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2026-12-28 02:55:51
+**زمان اجرا:** 2026-12-28 03:34:05
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **4916**
-- زنده (پورت باز و پاسخگو): **50**
-- مرده/غیرقابل‌دسترس: **1697**
-- تست کامل Xray: **150 کاندید، 50 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **4447**
+- زنده (پورت باز و پاسخگو): **73**
+- مرده/غیرقابل‌دسترس: **1441**
+- تست کامل Xray: **150 کاندید، 73 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vmess` : 37
-- `vless` : 7
-- `ss` : 6
+- `vmess` : 69
+- `vless` : 4
 
 ## بر اساس منبع
 
-- gh:ALIILAPRO : 2076
-- gh:mahdibland : 1359
-- @Outline_Vpn : 740
-- @VmessProtocol : 362
+- gh:ALIILAPRO : 2081
+- gh:mahdibland : 1362
+- @Outline_Vpn : 419
+- @VmessProtocol : 245
 - gh:NoMoreWalls : 221
-- @PrivateVPNs : 93
 - @V2RayConfigs : 65
+- @PrivateVPNs : 54
 
 ## ۱۰ کانفیگ سریع‌تر
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 34 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 35 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 36 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 42 | vmess | ✅@vmessprotocol | @VmessProtocol |
-| 45 | vmess | YFZ 259 @Outline_Vpn | @Outline_Vpn |
-| 46 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 51 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 51 | vmess | US 🇺🇸 / @Raydikalx / 49652C | gh:ALIILAPRO |
-| 52 | vmess | YFZ 610 @Outline_Vpn | @Outline_Vpn |
-| 56 | vmess | US 🇺🇸 / @Raydikalx / 677AB7 | gh:ALIILAPRO |
+| 45 | vmess | US 🇺🇸 / @Raydikalx / 4E9448 | gh:ALIILAPRO |
+| 48 | vmess | US 🇺🇸 / @Raydikalx / 8B0F45 | gh:ALIILAPRO |
+| 49 | vmess | US 🇺🇸 / @Raydikalx / F01ACA | gh:ALIILAPRO |
+| 50 | vmess | US 🇺🇸 / @Raydikalx / FF56DA | gh:ALIILAPRO |
+| 55 | vmess | US 🇺🇸 / @Raydikalx / 4C7698 | gh:ALIILAPRO |
+| 62 | vless | YFZ 783 @Outline_Vpn | @Outline_Vpn |
+| 63 | vmess | US 🇺🇸 / @Raydikalx / A92B42 | gh:ALIILAPRO |
+| 64 | vmess | GB 🇬🇧 / @Raydikalx / 7CD6E7 | gh:ALIILAPRO |
+| 64 | vmess | US 🇺🇸 / @Raydikalx / 7BCBDE | gh:ALIILAPRO |
+| 65 | vmess | US 🇺🇸 / @Raydikalx / 11D061 | gh:ALIILAPRO |
 
 ## نکات استفاده
 
