@@ -2,23 +2,31 @@
 """
 تست کانفیگ‌ها:
 ۱) تست TCP: آیا host:port باز و پاسخگو است؟ (فیلتر اولیه سریع)
-۲) تست کامل (اختیاری، با فلگ --xray): کانفیگ را روی هسته xray بالا می‌آورد
+۲) تست کامل (پیش‌فرض با --xray auto): کانفیگ را روی هسته xray بالا می‌آورد
    و از داخل تونل به https://www.gstatic.com/generate_204 درخواست می‌زند.
 """
 import base64
 import json
+import os
 import socket
 import subprocess
 import tempfile
 import time
-import os
+import zipfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from itertools import cycle
 from urllib.parse import urlsplit, parse_qs, unquote
+
+import requests
 
 from parser import b64decode
 
 CHECK_URL = "https://www.gstatic.com/generate_204"
 SOCKS_PORT = 10801
+# نسخهٔ xray روی آخرین پایدار v25 قفل شده — از v26 به بعد فرمت قدیمی outbound
+# (settings.vnext برای vmess و servers برای trojan/ss) حذف شده و کد ما با همان می‌سازد
+XRAY_VERSION = "v25.12.8"
+XRAY_RELEASE_URL = f"https://github.com/XTLS/Xray-core/releases/download/{XRAY_VERSION}/Xray-linux-64.zip"
 
 
 def tcp_ping(host, port, timeout=4.0):
@@ -62,8 +70,55 @@ def test_endpoints(configs, workers=60, timeout=4.0, attempts=2):
 
 
 # ---------------------------------------------------------------------------
-#  تست کامل با هسته xray (اختیاری)
+#  تست کامل با هسته xray (پیش‌فرض فعال با فلگ --xray auto)
 # ---------------------------------------------------------------------------
+
+def ensure_xray(spec="auto", out_dir="output"):
+    """مسیر باینری xray را پیدا یا دانلود می‌کند. خروجی: مسیر یا None
+    spec:
+      - "auto" → جستجو در PATH/پوشه پروژه، در نبود دانلود از ریلیز رسمی به /tmp
+      - "off"  → غیرفعال
+      - هر مسیر دیگر → همان مسیر استفاده می‌شود
+    """
+    if not spec or spec == "off":
+        return None
+    if spec != "auto":
+        return spec if os.path.isfile(spec) else None
+
+    candidates = [os.environ.get("XRAY_BIN"), os.path.abspath("xray"),
+                  os.path.join(out_dir, "xray")]
+    for c in candidates:
+        if c and os.path.isfile(c):
+            return os.path.abspath(c)
+
+    # دانلود از ریلیز رسمی Xray-core (زیپ شامل خود باینری + geoip.dat/geosite.dat)
+    dest_dir = os.path.join(tempfile.gettempdir(), "miti-xray")
+    bin_path = os.path.join(dest_dir, "xray")
+    if os.path.isfile(bin_path):
+        return bin_path
+    try:
+        os.makedirs(dest_dir, exist_ok=True)
+        zip_path = os.path.join(dest_dir, "xray.zip")
+        print("[*] دانلود خودکار هسته Xray از ریلیز رسمی ...")
+        with requests.get(XRAY_RELEASE_URL, stream=True, timeout=120) as r:
+            r.raise_for_status()
+            with open(zip_path, "wb") as f:
+                for chunk in r.iter_content(1 << 16):
+                    f.write(chunk)
+        with zipfile.ZipFile(zip_path) as z:
+            for member in ("xray", "geoip.dat", "geosite.dat"):
+                try:
+                    with z.open(member) as src, open(os.path.join(dest_dir, member), "wb") as dst:
+                        dst.write(src.read())
+                except KeyError:
+                    pass
+        os.chmod(bin_path, 0o755)
+        os.remove(zip_path)
+        return bin_path
+    except Exception as e:
+        print(f"[!] دانلود xray ناموفق بود — فقط تست TCP انجام می‌شود ({type(e).__name__}: {e})")
+        return None
+
 
 def _build_xray_outbound(link, socks_port):
     """ساخت outbound برای vmess/vless/trojan/ss از روی لینک"""
@@ -146,15 +201,16 @@ def _build_xray_outbound(link, socks_port):
     raise ValueError(f"تست کامل برای {scheme} پشتیبانی نمی‌شود")
 
 
-def _xray_full_test(link, xray_bin, timeout=12):
-    """کانفیگ را روی xray بالا می‌آورد و از داخل تونل generate_204 می‌گیرد. خروجی: ms یا None"""
+def _xray_full_test(link, xray_bin, timeout=12, socks_port=SOCKS_PORT):
+    """کانفیگ را روی xray بالا می‌آورد و از داخل تونل generate_204 می‌گیرد. خروجی: ms یا None
+    socks_port برای هر thread یکتا است تا تست موازی تداخل نکند."""
     try:
-        outbound = _build_xray_outbound(link, SOCKS_PORT)
+        outbound = _build_xray_outbound(link, socks_port)
     except Exception:
         return None
     conf = {
         "log": {"loglevel": "warning"},
-        "inbounds": [{"tag": "in", "listen": "127.0.0.1", "port": SOCKS_PORT, "protocol": "socks",
+        "inbounds": [{"tag": "in", "listen": "127.0.0.1", "port": socks_port, "protocol": "socks",
                       "settings": {"udp": False}}],
         "outbounds": [outbound, {"tag": "direct", "protocol": "freedom"}],
         "routing": {"rules": [{"type": "field", "ip": ["geoip:private"], "outboundTag": "direct"}]},
@@ -164,12 +220,13 @@ def _xray_full_test(link, xray_bin, timeout=12):
         conf_path = f.name
     proc = None
     try:
+        env = dict(os.environ, XRAY_LOCATION_ASSET=os.path.dirname(os.path.abspath(xray_bin)))
         proc = subprocess.Popen([xray_bin, "run", "-c", conf_path],
-                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        time.sleep(1.5)
+                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, env=env)
+        time.sleep(1.2)
         start = time.time()
         r = subprocess.run(
-            ["curl", "--socks5-hostname", f"127.0.0.1:{SOCKS_PORT}", "-m", str(timeout - 3),
+            ["curl", "--socks5-hostname", f"127.0.0.1:{socks_port}", "-m", str(timeout - 3),
              "-s", "-o", "/dev/null", "-w", "%{http_code}", CHECK_URL],
             capture_output=True, text=True, timeout=timeout)
         code = (r.stdout or "").strip()
@@ -191,17 +248,19 @@ def _xray_full_test(link, xray_bin, timeout=12):
             pass
 
 
-def full_test_with_xray(configs, xray_bin, workers=4, timeout=15):
-    """تست کامل پروتکلی روی کانفیگ‌ها — فقط وقتی باینری xray موجود است"""
+def full_test_with_xray(configs, xray_bin, workers=6, timeout=15):
+    """تست کامل پروتکلی روی کانفیگ‌ها — هر thread روی پورت SOCKS جداگانه"""
     testable = [c for c in configs if c["scheme"] in ("vmess", "vless", "trojan", "ss")]
     results = {}
+    ports = cycle(range(SOCKS_PORT, SOCKS_PORT + max(1, workers)))
     with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
-        futs = {ex.submit(_xray_full_test, c["link"], xray_bin, timeout): c for c in testable}
+        futs = {ex.submit(_xray_full_test, c["link"], xray_bin, timeout, next(ports)): c for c in testable}
         done = 0
         for f in as_completed(futs):
             c = futs[f]
             results[c["link"]] = f.result()
             done += 1
             if done % 10 == 0 or done == len(futs):
-                print(f"    تست کامل {done}/{len(futs)} کانفیگ ...")
+                ok = sum(1 for v in results.values() if v)
+                print(f"    تست کامل {done}/{len(futs)} کانفیگ — پاس‌شده: {ok} ...")
     return results
