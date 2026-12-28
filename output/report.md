@@ -1,43 +1,43 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2026-12-28 03:34:05
+**زمان اجرا:** 2026-12-28 04:10:30
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **4447**
-- زنده (پورت باز و پاسخگو): **73**
-- مرده/غیرقابل‌دسترس: **1441**
-- تست کامل Xray: **150 کاندید، 73 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **4425**
+- زنده (پورت باز و پاسخگو): **39**
+- مرده/غیرقابل‌دسترس: **1677**
+- تست کامل Xray: **150 کاندید، 39 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vmess` : 69
-- `vless` : 4
+- `vmess` : 28
+- `vless` : 11
 
 ## بر اساس منبع
 
-- gh:ALIILAPRO : 2081
-- gh:mahdibland : 1362
-- @Outline_Vpn : 419
-- @VmessProtocol : 245
-- gh:NoMoreWalls : 221
-- @V2RayConfigs : 65
-- @PrivateVPNs : 54
+- gh:ALIILAPRO : 1772
+- gh:mahdibland : 1340
+- @Outline_Vpn : 687
+- @VmessProtocol : 302
+- gh:NoMoreWalls : 179
+- @PrivateVPNs : 93
+- @V2RayConfigs : 52
 
 ## ۱۰ کانفیگ سریع‌تر
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 45 | vmess | US 🇺🇸 / @Raydikalx / 4E9448 | gh:ALIILAPRO |
-| 48 | vmess | US 🇺🇸 / @Raydikalx / 8B0F45 | gh:ALIILAPRO |
-| 49 | vmess | US 🇺🇸 / @Raydikalx / F01ACA | gh:ALIILAPRO |
-| 50 | vmess | US 🇺🇸 / @Raydikalx / FF56DA | gh:ALIILAPRO |
-| 55 | vmess | US 🇺🇸 / @Raydikalx / 4C7698 | gh:ALIILAPRO |
-| 62 | vless | YFZ 783 @Outline_Vpn | @Outline_Vpn |
-| 63 | vmess | US 🇺🇸 / @Raydikalx / A92B42 | gh:ALIILAPRO |
-| 64 | vmess | GB 🇬🇧 / @Raydikalx / 7CD6E7 | gh:ALIILAPRO |
-| 64 | vmess | US 🇺🇸 / @Raydikalx / 7BCBDE | gh:ALIILAPRO |
-| 65 | vmess | US 🇺🇸 / @Raydikalx / 11D061 | gh:ALIILAPRO |
+| 412 | vmess | US 🇺🇸 / @Raydikalx / 255932 | gh:ALIILAPRO |
+| 470 | vmess | US 🇺🇸 / @Raydikalx / D39A6C | gh:ALIILAPRO |
+| 645 | vless | 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms | gh:ALIILAPRO |
+| 791 | vless | 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 2ms | gh:ALIILAPRO |
+| 900 | vmess | US 🇺🇸 / @Raydikalx / EC8581 | gh:ALIILAPRO |
+| 942 | vless | 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 13ms | gh:ALIILAPRO |
+| 975 | vmess | CA 🇨🇦 / @Raydikalx / 101470 | gh:ALIILAPRO |
+| 1165 | vless | 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms | gh:ALIILAPRO |
+| 1195 | vless | 🆔configx2ray 🔒 VL-WS-N/A ❔ XX 9ms | gh:ALIILAPRO |
+| 1228 | vless | 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms | gh:ALIILAPRO |
 
 ## نکات استفاده
 
