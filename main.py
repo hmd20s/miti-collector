@@ -14,13 +14,14 @@ from collections import Counter, defaultdict
 
 from collector import fetch_all_channels
 from github_sources import fetch_gh_sources
-from parser import extract_from_text
+from parser import config_key, extract_from_text
 from tester import test_endpoints, full_test_with_xray, ensure_xray
 
 
 def _cfg_key(c):
-    """کلید یکتایی کانفیگ — مستقل از نام/تگ"""
-    return (c["scheme"], c["host"], c["port"], c["link"].split("#")[0])
+    """کلید یکتایی کانفیگ — استاندارد و مشترک با اسکنر (parser.config_key)
+    قالب‌های مختلف نوشتنِ یک کانفیگ به یک کلید می‌رسند و دوباره شمرده نمی‌شوند."""
+    return config_key(c["link"])
 
 
 def merge_configs(*lists):
