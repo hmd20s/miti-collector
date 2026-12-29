@@ -1,31 +1,31 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2026-12-28 15:22:25
+**زمان اجرا:** 2026-12-29 00:29:58
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **5484**
+- کل کانفیگ‌های یکتا: **7763**
 - زنده (پورت باز و پاسخگو): **19**
-- مرده/غیرقابل‌دسترس: **1926**
+- مرده/غیرقابل‌دسترس: **3661**
 - تست کامل Xray: **150 کاندید، 19 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vmess` : 14
-- `vless` : 4
-- `trojan` : 1
+- `vmess` : 15
+- `ss` : 3
+- `vless` : 1
 
 ## بر اساس منبع
 
-- gh:ALIILAPRO : 1754
-- gh:mahdibland : 1482
-- @Outline_Vpn : 687
-- @prrofile_purple : 556
-- @VmessProtocol : 305
+- gh:mahdibland : 3691
+- gh:ALIILAPRO : 1822
+- @Outline_Vpn : 688
+- @prrofile_purple : 560
+- @VmessProtocol : 316
 - @v2rayngvpn : 226
-- gh:NoMoreWalls : 160
-- @V2rayNGX : 149
-- @PrivateVPNs : 92
+- @V2rayNGX : 153
+- gh:NoMoreWalls : 140
+- @PrivateVPNs : 94
 - @V2RayConfigs : 52
 - @FreakConfig : 21
 
@@ -33,16 +33,16 @@
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 1269 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 1341 | vmess | US 🇺🇸 / @Raydikalx / 09CFBA | gh:ALIILAPRO |
-| 1855 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 2095 | vmess | US 🇺🇸 / @Raydikalx / 0647A8 | gh:ALIILAPRO |
-| 2317 | vmess | US 🇺🇸 / @Raydikalx / D6B883 | gh:ALIILAPRO |
-| 2548 | vmess | US 🇺🇸 / @Raydikalx / C6BB00 | gh:ALIILAPRO |
-| 2898 | vmess | US 🇺🇸 / @Raydikalx / 504900 | gh:ALIILAPRO |
-| 3431 | trojan | ✅@vmessprotocol | @VmessProtocol |
-| 4357 | vmess | IR 🇮🇷 / @Raydikalx / 9494E3 | gh:ALIILAPRO |
-| 4397 | vmess | US 🇺🇸 / @Raydikalx / C7986A | gh:ALIILAPRO |
+| 42 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 48 | ss | YFZ 142 @Outline_Vpn | @Outline_Vpn |
+| 55 | vmess | US 🇺🇸 / @Raydikalx / B14EB6 | gh:ALIILAPRO |
+| 55 | vmess | US 🇺🇸 / @Raydikalx / 6BCF84 | gh:ALIILAPRO |
+| 56 | vmess | US 🇺🇸 / @Raydikalx / 062D69 | gh:ALIILAPRO |
+| 60 | vmess | US 🇺🇸 / @Raydikalx / 0FE68C | gh:ALIILAPRO |
+| 61 | vmess | US 🇺🇸 / @Raydikalx / 53A4E5 | gh:ALIILAPRO |
+| 62 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 65 | vmess | US 🇺🇸 / @Raydikalx / F1500A | gh:ALIILAPRO |
+| 69 | vmess | US 🇺🇸 / @Raydikalx / 41EBAE | gh:ALIILAPRO |
 
 ## نکات استفاده
 
