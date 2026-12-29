@@ -1,44 +1,47 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2026-12-29 01:24:15
+**زمان اجرا:** 2026-12-29 09:05:23
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **7064**
-- زنده (پورت باز و پاسخگو): **7**
-- مرده/غیرقابل‌دسترس: **3281**
-- تست کامل Xray: **150 کاندید، 7 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **7848**
+- زنده (پورت باز و پاسخگو): **16**
+- مرده/غیرقابل‌دسترس: **3686**
+- تست کامل Xray: **150 کاندید، 16 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vless` : 5
-- `vmess` : 2
+- `vmess` : 15
+- `vless` : 1
 
 ## بر اساس منبع
 
-- gh:mahdibland : 3712
-- gh:ALIILAPRO : 1834
-- @Outline_Vpn : 388
-- @prrofile_purple : 372
-- @VmessProtocol : 228
-- @v2rayngvpn : 169
-- gh:NoMoreWalls : 141
-- @V2rayNGX : 89
-- @PrivateVPNs : 54
+- gh:mahdibland : 3698
+- gh:ALIILAPRO : 1840
+- @Outline_Vpn : 688
+- @prrofile_purple : 557
+- @VmessProtocol : 320
+- @v2rayngvpn : 235
+- gh:NoMoreWalls : 191
+- @V2rayNGX : 155
+- @PrivateVPNs : 92
 - @V2RayConfigs : 52
-- @FreakConfig : 25
+- @FreakConfig : 20
 
 ## ۱۰ کانفیگ سریع‌تر
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 600 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 619 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 1054 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 1542 | vmess | 🏁RELAY-172.64.144.100-0867 | gh:mahdibland |
-| 4663 | vless | 🔰 @prrofile_purple (تلگرام) | @prrofile_purple |
-| 8191 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 11590 | vmess | US 🇺🇸 / @Raydikalx / 905BEC | gh:ALIILAPRO |
+| 1673 | vmess | US 🇺🇸 / @Raydikalx / F60DB5 | gh:ALIILAPRO |
+| 2040 | vless | 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 34ms | gh:ALIILAPRO |
+| 2595 | vmess | US 🇺🇸 / @Raydikalx / 585C7C | gh:ALIILAPRO |
+| 2798 | vmess | US 🇺🇸 / @Raydikalx / B09191 | gh:ALIILAPRO |
+| 3159 | vmess | CA 🇨🇦 / @Raydikalx / 101470 | gh:ALIILAPRO |
+| 3430 | vmess | CA 🇨🇦 / @Raydikalx / 39BCBB | gh:ALIILAPRO |
+| 3762 | vmess | US 🇺🇸 / @Raydikalx / 5C1DAC | gh:ALIILAPRO |
+| 4179 | vmess | US 🇺🇸 / @Raydikalx / F65B9D | gh:ALIILAPRO |
+| 5197 | vmess | US 🇺🇸 / @Raydikalx / 68D797 | gh:ALIILAPRO |
+| 5266 | vmess | US 🇺🇸 / @Raydikalx / 08A0D1 | gh:ALIILAPRO |
 
 ## نکات استفاده
 
