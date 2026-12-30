@@ -1,27 +1,27 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2026-12-29 22:58:51
+**زمان اجرا:** 2026-12-30 03:56:19
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **7105**
-- زنده (پورت باز و پاسخگو): **30**
-- مرده/غیرقابل‌دسترس: **3301**
-- تست کامل Xray: **150 کاندید، 30 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **7131**
+- زنده (پورت باز و پاسخگو): **16**
+- مرده/غیرقابل‌دسترس: **3306**
+- تست کامل Xray: **150 کاندید، 16 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vmess` : 22
-- `vless` : 8
+- `vmess` : 15
+- `vless` : 1
 
 ## بر اساس منبع
 
-- gh:mahdibland : 3713
-- gh:ALIILAPRO : 1876
+- gh:mahdibland : 3714
+- gh:ALIILAPRO : 1883
 - @Outline_Vpn : 401
-- @prrofile_purple : 367
-- @VmessProtocol : 223
-- gh:NoMoreWalls : 158
+- @prrofile_purple : 372
+- @VmessProtocol : 224
+- gh:NoMoreWalls : 170
 - @v2rayngvpn : 147
 - @V2rayNGX : 79
 - @PrivateVPNs : 56
@@ -32,16 +32,16 @@
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 32 | vmess | US 🇺🇸 / @Raydikalx / 452ED5 | gh:ALIILAPRO |
-| 32 | vless | 🇺🇸[www.v2nodes.com] vless-US-1 | gh:NoMoreWalls |
-| 46 | vmess | US 🇺🇸 / @Raydikalx / 18811D | gh:ALIILAPRO |
-| 47 | vless | YFZ 672 @Outline_Vpn | @Outline_Vpn |
-| 50 | vmess | US 🇺🇸 / @Raydikalx / 8E2747 | gh:ALIILAPRO |
-| 50 | vmess | US 🇺🇸 / @Raydikalx / D6B65E | gh:ALIILAPRO |
-| 67 | vmess | US 🇺🇸 / @Raydikalx / D33BD1 | gh:ALIILAPRO |
-| 68 | vmess | US 🇺🇸 / @Raydikalx / 4692B3 | gh:ALIILAPRO |
-| 68 | vmess | US 🇺🇸 / @Raydikalx / FB45F0 | gh:ALIILAPRO |
-| 69 | vless | YFZ 783 @Outline_Vpn | @Outline_Vpn |
+| 54 | vmess | US 🇺🇸 / @Raydikalx / E1DF45 | gh:ALIILAPRO |
+| 56 | vmess | US 🇺🇸 / @Raydikalx / F4EE7D | gh:ALIILAPRO |
+| 62 | vmess | US 🇺🇸 / @Raydikalx / 062D69 | gh:ALIILAPRO |
+| 253 | vmess | US 🇺🇸 / @Raydikalx / 585C7C | gh:ALIILAPRO |
+| 282 | vmess | US 🇺🇸 / @Raydikalx / 553958 | gh:ALIILAPRO |
+| 309 | vmess | US 🇺🇸 / @Raydikalx / 2941AE | gh:ALIILAPRO |
+| 364 | vmess | US 🇺🇸 / @Raydikalx / 125CAC | gh:ALIILAPRO |
+| 924 | vmess | US 🇺🇸 / @Raydikalx / D39A6C | gh:ALIILAPRO |
+| 1045 | vmess | US 🇺🇸 / @Raydikalx / 04A84E | gh:ALIILAPRO |
+| 1117 | vmess | US 🇺🇸 / @Raydikalx / 88BA62 | gh:ALIILAPRO |
 
 ## نکات استفاده
 
