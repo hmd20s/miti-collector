@@ -1,42 +1,46 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2026-12-31 02:11:46
+**زمان اجرا:** 2026-12-31 04:03:18
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **8053**
-- زنده (پورت باز و پاسخگو): **5**
-- مرده/غیرقابل‌دسترس: **3837**
-- تست کامل Xray: **150 کاندید، 5 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **7288**
+- زنده (پورت باز و پاسخگو): **9**
+- مرده/غیرقابل‌دسترس: **3434**
+- تست کامل Xray: **150 کاندید، 9 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vless` : 4
-- `vmess` : 1
+- `vmess` : 6
+- `vless` : 3
 
 ## بر اساس منبع
 
-- gh:mahdibland : 3854
-- gh:ALIILAPRO : 1884
-- @Outline_Vpn : 689
-- @prrofile_purple : 554
-- @VmessProtocol : 331
-- @v2rayngvpn : 242
-- gh:NoMoreWalls : 171
-- @V2rayNGX : 158
-- @PrivateVPNs : 94
+- gh:mahdibland : 3875
+- gh:ALIILAPRO : 1913
+- @Outline_Vpn : 400
+- @prrofile_purple : 367
+- @VmessProtocol : 233
+- gh:NoMoreWalls : 174
+- @v2rayngvpn : 120
+- @V2rayNGX : 71
+- @PrivateVPNs : 54
 - @V2RayConfigs : 52
-- @FreakConfig : 24
+- @FreakConfig : 29
 
 ## ۱۰ کانفیگ سریع‌تر
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 39 | vmess | YFZ 520 @Outline_Vpn | @Outline_Vpn |
-| 164 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 1407 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 4876 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 7379 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 53 | vmess | YFZ 520 @Outline_Vpn | @Outline_Vpn |
+| 186 | vless | @V2rayNGVPN > کانفیگ رایگان | @v2rayngvpn |
+| 1654 | vmess | US 🇺🇸 / @Raydikalx / C972B5 | gh:ALIILAPRO |
+| 1759 | vmess | US 🇺🇸 / @Raydikalx / 1C423B | gh:ALIILAPRO |
+| 1800 | vmess | US 🇺🇸 / @Raydikalx / 8B8136 | gh:ALIILAPRO |
+| 2521 | vmess | US 🇺🇸 / @Raydikalx / 125CAC | gh:ALIILAPRO |
+| 2824 | vmess | US 🇺🇸 / @Raydikalx / EC8581 | gh:ALIILAPRO |
+| 8592 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 10864 | vless | ✅@vmessprotocol | @VmessProtocol |
 
 ## نکات استفاده
 
