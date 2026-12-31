@@ -1,46 +1,48 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2026-12-31 04:03:18
+**زمان اجرا:** 2026-12-31 11:55:06
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **7288**
-- زنده (پورت باز و پاسخگو): **9**
-- مرده/غیرقابل‌دسترس: **3434**
-- تست کامل Xray: **150 کاندید، 9 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **8074**
+- زنده (پورت باز و پاسخگو): **14**
+- مرده/غیرقابل‌دسترس: **3850**
+- تست کامل Xray: **150 کاندید، 14 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vmess` : 6
-- `vless` : 3
+- `ss` : 7
+- `vless` : 5
+- `vmess` : 2
 
 ## بر اساس منبع
 
-- gh:mahdibland : 3875
-- gh:ALIILAPRO : 1913
-- @Outline_Vpn : 400
-- @prrofile_purple : 367
-- @VmessProtocol : 233
-- gh:NoMoreWalls : 174
-- @v2rayngvpn : 120
-- @V2rayNGX : 71
-- @PrivateVPNs : 54
+- gh:mahdibland : 3860
+- gh:ALIILAPRO : 1899
+- @Outline_Vpn : 689
+- @prrofile_purple : 554
+- @VmessProtocol : 341
+- @v2rayngvpn : 240
+- gh:NoMoreWalls : 167
+- @V2rayNGX : 158
+- @PrivateVPNs : 92
 - @V2RayConfigs : 52
-- @FreakConfig : 29
+- @FreakConfig : 22
 
 ## ۱۰ کانفیگ سریع‌تر
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 53 | vmess | YFZ 520 @Outline_Vpn | @Outline_Vpn |
-| 186 | vless | @V2rayNGVPN > کانفیگ رایگان | @v2rayngvpn |
-| 1654 | vmess | US 🇺🇸 / @Raydikalx / C972B5 | gh:ALIILAPRO |
-| 1759 | vmess | US 🇺🇸 / @Raydikalx / 1C423B | gh:ALIILAPRO |
-| 1800 | vmess | US 🇺🇸 / @Raydikalx / 8B8136 | gh:ALIILAPRO |
-| 2521 | vmess | US 🇺🇸 / @Raydikalx / 125CAC | gh:ALIILAPRO |
-| 2824 | vmess | US 🇺🇸 / @Raydikalx / EC8581 | gh:ALIILAPRO |
-| 8592 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 10864 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 33 | ss | YFZ 142 @Outline_Vpn | @Outline_Vpn |
+| 35 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 35 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 36 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 40 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 1698 | vmess | YFZ 1059 @Outline_Vpn | @Outline_Vpn |
+| 2438 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 2527 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 3030 | vmess | ✅@vmessprotocol | @VmessProtocol |
+| 3144 | vless | ✅@vmessprotocol | @VmessProtocol |
 
 ## نکات استفاده
 
