@@ -1,47 +1,47 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2026-12-31 22:59:41
+**زمان اجرا:** 2027-01-01 01:11:20
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **7253**
-- زنده (پورت باز و پاسخگو): **30**
-- مرده/غیرقابل‌دسترس: **3426**
-- تست کامل Xray: **150 کاندید، 30 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **8009**
+- زنده (پورت باز و پاسخگو): **14**
+- مرده/غیرقابل‌دسترس: **3826**
+- تست کامل Xray: **150 کاندید، 14 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vmess` : 26
-- `vless` : 4
+- `vmess` : 11
+- `vless` : 3
 
 ## بر اساس منبع
 
-- gh:mahdibland : 3873
-- gh:ALIILAPRO : 1872
-- @Outline_Vpn : 408
-- @prrofile_purple : 370
-- @VmessProtocol : 234
-- gh:NoMoreWalls : 171
-- @v2rayngvpn : 125
-- @V2rayNGX : 72
-- @PrivateVPNs : 53
+- gh:mahdibland : 3854
+- gh:ALIILAPRO : 1851
+- @Outline_Vpn : 696
+- @prrofile_purple : 550
+- @VmessProtocol : 330
+- @v2rayngvpn : 232
+- gh:NoMoreWalls : 170
+- @V2rayNGX : 159
+- @PrivateVPNs : 93
 - @V2RayConfigs : 52
-- @FreakConfig : 23
+- @FreakConfig : 22
 
 ## ۱۰ کانفیگ سریع‌تر
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 58 | vmess | US 🇺🇸 / @Raydikalx / 1DD33C | gh:ALIILAPRO |
-| 59 | vmess | US 🇺🇸 / @Raydikalx / 7925BD | gh:ALIILAPRO |
-| 59 | vmess | US 🇺🇸 / @Raydikalx / 3E303C | gh:ALIILAPRO |
-| 60 | vmess | US 🇺🇸 / @Raydikalx / DCEDB2 | gh:ALIILAPRO |
-| 63 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 72 | vmess | US 🇺🇸 / @Raydikalx / 760CFB | gh:ALIILAPRO |
-| 73 | vless | 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 52ms | gh:ALIILAPRO |
-| 319 | vmess | US 🇺🇸 / @Raydikalx / E24359 | gh:ALIILAPRO |
-| 1255 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 1781 | vmess | US 🇺🇸 / @Raydikalx / C40235 | gh:ALIILAPRO |
+| 63 | vmess | US 🇺🇸 / @Raydikalx / 57A430 | gh:ALIILAPRO |
+| 67 | vmess | US 🇺🇸 / @Raydikalx / C6E575 | gh:ALIILAPRO |
+| 73 | vmess | US 🇺🇸 / @Raydikalx / 14767B | gh:ALIILAPRO |
+| 85 | vmess | US 🇺🇸 / @Raydikalx / 08B2F8 | gh:ALIILAPRO |
+| 88 | vmess | US 🇺🇸 / @Raydikalx / 8FBB0C | gh:ALIILAPRO |
+| 127 | vless | 香港2/@ripaojiedian | gh:NoMoreWalls |
+| 133 | vless | @V2rayNGVPN > کانفیگ رایگان | @v2rayngvpn |
+| 1021 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 1332 | vmess | US 🇺🇸 / @Raydikalx / 5A4804 | gh:ALIILAPRO |
+| 1972 | vmess | US 🇺🇸 / @Raydikalx / 619116 | gh:ALIILAPRO |
 
 ## نکات استفاده
 
