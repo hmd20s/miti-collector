@@ -1,47 +1,47 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2027-01-01 23:02:47
+**زمان اجرا:** 2027-01-01 23:11:35
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **7380**
-- زنده (پورت باز و پاسخگو): **28**
-- مرده/غیرقابل‌دسترس: **3425**
-- تست کامل Xray: **150 کاندید، 28 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **8168**
+- زنده (پورت باز و پاسخگو): **13**
+- مرده/غیرقابل‌دسترس: **3846**
+- تست کامل Xray: **150 کاندید، 13 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vmess` : 25
-- `vless` : 3
+- `ss` : 8
+- `vless` : 5
 
 ## بر اساس منبع
 
-- gh:mahdibland : 3883
-- gh:ALIILAPRO : 2020
-- @Outline_Vpn : 438
-- @prrofile_purple : 344
-- @VmessProtocol : 198
-- gh:NoMoreWalls : 158
-- @v2rayngvpn : 145
-- @V2rayNGX : 72
-- @PrivateVPNs : 53
+- gh:mahdibland : 3868
+- gh:ALIILAPRO : 2004
+- @Outline_Vpn : 738
+- @prrofile_purple : 538
+- @VmessProtocol : 321
+- @v2rayngvpn : 223
+- @V2rayNGX : 160
+- gh:NoMoreWalls : 156
+- @PrivateVPNs : 93
 - @V2RayConfigs : 52
-- @FreakConfig : 17
+- @FreakConfig : 15
 
 ## ۱۰ کانفیگ سریع‌تر
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 68 | vmess | US 🇺🇸 / @Raydikalx / 62F9E3 | gh:ALIILAPRO |
-| 71 | vmess | US 🇺🇸 / @Raydikalx / 182BE5 | gh:ALIILAPRO |
-| 72 | vmess | US 🇺🇸 / @Raydikalx / 87EC8D | gh:ALIILAPRO |
-| 74 | vmess | US 🇺🇸 / @Raydikalx / B9357A | gh:ALIILAPRO |
-| 74 | vmess | US 🇺🇸 / @Raydikalx / 2DE0A4 | gh:ALIILAPRO |
-| 80 | vmess | US 🇺🇸 / @Raydikalx / F53F7C | gh:ALIILAPRO |
-| 82 | vmess | US 🇺🇸 / @Raydikalx / 08B2F8 | gh:ALIILAPRO |
-| 84 | vmess | US 🇺🇸 / @Raydikalx / 14767B | gh:ALIILAPRO |
-| 86 | vmess | US 🇺🇸 / @Raydikalx / D1E366 | gh:ALIILAPRO |
-| 97 | vmess | US 🇺🇸 / @Raydikalx / 4CCDF1 | gh:ALIILAPRO |
+| 32 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 34 | ss | YFZ 142 @Outline_Vpn | @Outline_Vpn |
+| 34 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 37 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 41 | ss | YFZ 1099 @Outline_Vpn | @Outline_Vpn |
+| 44 | ss | YFZ 1127 @Outline_Vpn | @Outline_Vpn |
+| 56 | ss | YFZ 1128 @Outline_Vpn | @Outline_Vpn |
+| 1220 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 1469 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 1685 | ss | ✅@vmessprotocol | @VmessProtocol |
 
 ## نکات استفاده
 
