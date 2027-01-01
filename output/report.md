@@ -1,48 +1,47 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2027-01-01 17:57:41
+**زمان اجرا:** 2027-01-01 23:02:47
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **8052**
-- زنده (پورت باز و پاسخگو): **16**
-- مرده/غیرقابل‌دسترس: **3843**
-- تست کامل Xray: **150 کاندید، 16 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **7380**
+- زنده (پورت باز و پاسخگو): **28**
+- مرده/غیرقابل‌دسترس: **3425**
+- تست کامل Xray: **150 کاندید، 28 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `ss` : 9
-- `vless` : 6
-- `vmess` : 1
+- `vmess` : 25
+- `vless` : 3
 
 ## بر اساس منبع
 
-- gh:mahdibland : 3868
-- gh:ALIILAPRO : 1899
-- @Outline_Vpn : 721
-- @prrofile_purple : 537
-- @VmessProtocol : 325
-- @v2rayngvpn : 224
-- @V2rayNGX : 160
-- gh:NoMoreWalls : 149
-- @PrivateVPNs : 95
+- gh:mahdibland : 3883
+- gh:ALIILAPRO : 2020
+- @Outline_Vpn : 438
+- @prrofile_purple : 344
+- @VmessProtocol : 198
+- gh:NoMoreWalls : 158
+- @v2rayngvpn : 145
+- @V2rayNGX : 72
+- @PrivateVPNs : 53
 - @V2RayConfigs : 52
-- @FreakConfig : 22
+- @FreakConfig : 17
 
 ## ۱۰ کانفیگ سریع‌تر
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 32 | ss | YFZ 142 @Outline_Vpn | @Outline_Vpn |
-| 33 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 34 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 36 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 39 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 47 | ss | YFZ 1107 @Outline_Vpn | @Outline_Vpn |
-| 49 | ss | YFZ 1099 @Outline_Vpn | @Outline_Vpn |
-| 54 | vmess | YFZ 1059 @Outline_Vpn | @Outline_Vpn |
-| 1075 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 1540 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 68 | vmess | US 🇺🇸 / @Raydikalx / 62F9E3 | gh:ALIILAPRO |
+| 71 | vmess | US 🇺🇸 / @Raydikalx / 182BE5 | gh:ALIILAPRO |
+| 72 | vmess | US 🇺🇸 / @Raydikalx / 87EC8D | gh:ALIILAPRO |
+| 74 | vmess | US 🇺🇸 / @Raydikalx / B9357A | gh:ALIILAPRO |
+| 74 | vmess | US 🇺🇸 / @Raydikalx / 2DE0A4 | gh:ALIILAPRO |
+| 80 | vmess | US 🇺🇸 / @Raydikalx / F53F7C | gh:ALIILAPRO |
+| 82 | vmess | US 🇺🇸 / @Raydikalx / 08B2F8 | gh:ALIILAPRO |
+| 84 | vmess | US 🇺🇸 / @Raydikalx / 14767B | gh:ALIILAPRO |
+| 86 | vmess | US 🇺🇸 / @Raydikalx / D1E366 | gh:ALIILAPRO |
+| 97 | vmess | US 🇺🇸 / @Raydikalx / 4CCDF1 | gh:ALIILAPRO |
 
 ## نکات استفاده
 
