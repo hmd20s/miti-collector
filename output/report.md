@@ -1,47 +1,47 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2027-01-01 23:11:35
+**زمان اجرا:** 2027-01-02 03:52:55
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **8168**
-- زنده (پورت باز و پاسخگو): **13**
-- مرده/غیرقابل‌دسترس: **3846**
-- تست کامل Xray: **150 کاندید، 13 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **7303**
+- زنده (پورت باز و پاسخگو): **19**
+- مرده/غیرقابل‌دسترس: **3523**
+- تست کامل Xray: **150 کاندید، 19 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `ss` : 8
-- `vless` : 5
+- `vmess` : 17
+- `vless` : 2
 
 ## بر اساس منبع
 
-- gh:mahdibland : 3868
-- gh:ALIILAPRO : 2004
-- @Outline_Vpn : 738
-- @prrofile_purple : 538
-- @VmessProtocol : 321
-- @v2rayngvpn : 223
-- @V2rayNGX : 160
-- gh:NoMoreWalls : 156
-- @PrivateVPNs : 93
+- gh:mahdibland : 3881
+- gh:ALIILAPRO : 2026
+- @Outline_Vpn : 438
+- @prrofile_purple : 296
+- @VmessProtocol : 170
+- gh:NoMoreWalls : 159
+- @v2rayngvpn : 153
+- @V2rayNGX : 70
+- @PrivateVPNs : 53
 - @V2RayConfigs : 52
-- @FreakConfig : 15
+- @FreakConfig : 5
 
 ## ۱۰ کانفیگ سریع‌تر
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 32 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 34 | ss | YFZ 142 @Outline_Vpn | @Outline_Vpn |
-| 34 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 37 | ss | ✅@vmessprotocol | @VmessProtocol |
-| 41 | ss | YFZ 1099 @Outline_Vpn | @Outline_Vpn |
-| 44 | ss | YFZ 1127 @Outline_Vpn | @Outline_Vpn |
-| 56 | ss | YFZ 1128 @Outline_Vpn | @Outline_Vpn |
-| 1220 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 1469 | vless | ✅@vmessprotocol | @VmessProtocol |
-| 1685 | ss | ✅@vmessprotocol | @VmessProtocol |
+| 112 | vmess | CA 🇨🇦 / @Raydikalx / 39BCBB | gh:ALIILAPRO |
+| 131 | vmess | CA 🇨🇦 / @Raydikalx / 0C8E98 | gh:ALIILAPRO |
+| 145 | vmess | CA 🇨🇦 / @Raydikalx / 553958 | gh:ALIILAPRO |
+| 147 | vmess | CA 🇨🇦 / @Raydikalx / A6F012 | gh:ALIILAPRO |
+| 613 | vmess | 🏁RELAY-104.18.6.138-1353 | gh:mahdibland |
+| 832 | vmess | CA 🇨🇦 / @Raydikalx / C7986A | gh:ALIILAPRO |
+| 847 | vmess | CA 🇨🇦 / @Raydikalx / 08463F | gh:ALIILAPRO |
+| 862 | vmess | CA 🇨🇦 / @Raydikalx / 1C423B | gh:ALIILAPRO |
+| 880 | vmess | CA 🇨🇦 / @Raydikalx / 5A4B00 | gh:ALIILAPRO |
+| 1042 | vmess | CA 🇨🇦 / @Raydikalx / 619116 | gh:ALIILAPRO |
 
 ## نکات استفاده
 
