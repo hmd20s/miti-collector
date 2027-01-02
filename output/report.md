@@ -1,47 +1,47 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2027-01-02 03:52:55
+**زمان اجرا:** 2027-01-02 04:28:54
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **7303**
-- زنده (پورت باز و پاسخگو): **19**
-- مرده/غیرقابل‌دسترس: **3523**
-- تست کامل Xray: **150 کاندید، 19 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **8119**
+- زنده (پورت باز و پاسخگو): **22**
+- مرده/غیرقابل‌دسترس: **3987**
+- تست کامل Xray: **150 کاندید، 22 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vmess` : 17
-- `vless` : 2
+- `vmess` : 15
+- `vless` : 7
 
 ## بر اساس منبع
 
-- gh:mahdibland : 3881
-- gh:ALIILAPRO : 2026
-- @Outline_Vpn : 438
-- @prrofile_purple : 296
-- @VmessProtocol : 170
-- gh:NoMoreWalls : 159
-- @v2rayngvpn : 153
-- @V2rayNGX : 70
-- @PrivateVPNs : 53
+- gh:mahdibland : 3867
+- gh:ALIILAPRO : 2009
+- @Outline_Vpn : 738
+- @prrofile_purple : 503
+- @VmessProtocol : 308
+- @v2rayngvpn : 227
+- @V2rayNGX : 160
+- gh:NoMoreWalls : 156
+- @PrivateVPNs : 93
 - @V2RayConfigs : 52
-- @FreakConfig : 5
+- @FreakConfig : 6
 
 ## ۱۰ کانفیگ سریع‌تر
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 112 | vmess | CA 🇨🇦 / @Raydikalx / 39BCBB | gh:ALIILAPRO |
-| 131 | vmess | CA 🇨🇦 / @Raydikalx / 0C8E98 | gh:ALIILAPRO |
-| 145 | vmess | CA 🇨🇦 / @Raydikalx / 553958 | gh:ALIILAPRO |
-| 147 | vmess | CA 🇨🇦 / @Raydikalx / A6F012 | gh:ALIILAPRO |
-| 613 | vmess | 🏁RELAY-104.18.6.138-1353 | gh:mahdibland |
-| 832 | vmess | CA 🇨🇦 / @Raydikalx / C7986A | gh:ALIILAPRO |
-| 847 | vmess | CA 🇨🇦 / @Raydikalx / 08463F | gh:ALIILAPRO |
-| 862 | vmess | CA 🇨🇦 / @Raydikalx / 1C423B | gh:ALIILAPRO |
-| 880 | vmess | CA 🇨🇦 / @Raydikalx / 5A4B00 | gh:ALIILAPRO |
-| 1042 | vmess | CA 🇨🇦 / @Raydikalx / 619116 | gh:ALIILAPRO |
+| 592 | vmess | CA 🇨🇦 / @Raydikalx / 948F37 | gh:ALIILAPRO |
+| 597 | vmess | CA 🇨🇦 / @Raydikalx / F65B9D | gh:ALIILAPRO |
+| 607 | vless | YFZ 898 @Outline_Vpn | @Outline_Vpn |
+| 611 | vmess | CA 🇨🇦 / @Raydikalx / C7986A | gh:ALIILAPRO |
+| 623 | vmess | CA 🇨🇦 / @Raydikalx / 5A4804 | gh:ALIILAPRO |
+| 650 | vmess | CA 🇨🇦 / @Raydikalx / A72B09 | gh:ALIILAPRO |
+| 667 | vmess | CA 🇨🇦 / @Raydikalx / 7E72D0 | gh:ALIILAPRO |
+| 763 | vmess | CA 🇨🇦 / @Raydikalx / 04A84E | gh:ALIILAPRO |
+| 842 | vmess | CA 🇨🇦 / @Raydikalx / D6B883 | gh:ALIILAPRO |
+| 861 | vless | ✅@vmessprotocol | @VmessProtocol |
 
 ## نکات استفاده
 
