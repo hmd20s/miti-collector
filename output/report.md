@@ -1,30 +1,30 @@
 # گزارش جمع‌آوری و تست کانفیگ‌ها
 
-**زمان اجرا:** 2027-01-02 04:28:54
+**زمان اجرا:** 2027-01-02 12:47:22
 
 ## خلاصه
 
-- کل کانفیگ‌های یکتا: **8119**
-- زنده (پورت باز و پاسخگو): **22**
-- مرده/غیرقابل‌دسترس: **3987**
-- تست کامل Xray: **150 کاندید، 22 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
+- کل کانفیگ‌های یکتا: **7299**
+- زنده (پورت باز و پاسخگو): **9**
+- مرده/غیرقابل‌دسترس: **3517**
+- تست کامل Xray: **150 کاندید، 9 پاس** (فقط پاس‌شده‌ها وارد اشتراک می‌شوند)
 
 ## بر اساس پروتکل (زنده‌ها)
 
-- `vmess` : 15
-- `vless` : 7
+- `vmess` : 5
+- `vless` : 4
 
 ## بر اساس منبع
 
-- gh:mahdibland : 3867
-- gh:ALIILAPRO : 2009
-- @Outline_Vpn : 738
-- @prrofile_purple : 503
-- @VmessProtocol : 308
-- @v2rayngvpn : 227
-- @V2rayNGX : 160
-- gh:NoMoreWalls : 156
-- @PrivateVPNs : 93
+- gh:mahdibland : 3886
+- gh:ALIILAPRO : 2044
+- @Outline_Vpn : 438
+- @prrofile_purple : 251
+- gh:NoMoreWalls : 172
+- @VmessProtocol : 170
+- @v2rayngvpn : 155
+- @V2rayNGX : 66
+- @PrivateVPNs : 59
 - @V2RayConfigs : 52
 - @FreakConfig : 6
 
@@ -32,16 +32,15 @@
 
 | پینگ(ms) | پروتکل | نام | منبع |
 |---|---|---|---|
-| 592 | vmess | CA 🇨🇦 / @Raydikalx / 948F37 | gh:ALIILAPRO |
-| 597 | vmess | CA 🇨🇦 / @Raydikalx / F65B9D | gh:ALIILAPRO |
-| 607 | vless | YFZ 898 @Outline_Vpn | @Outline_Vpn |
-| 611 | vmess | CA 🇨🇦 / @Raydikalx / C7986A | gh:ALIILAPRO |
-| 623 | vmess | CA 🇨🇦 / @Raydikalx / 5A4804 | gh:ALIILAPRO |
-| 650 | vmess | CA 🇨🇦 / @Raydikalx / A72B09 | gh:ALIILAPRO |
-| 667 | vmess | CA 🇨🇦 / @Raydikalx / 7E72D0 | gh:ALIILAPRO |
-| 763 | vmess | CA 🇨🇦 / @Raydikalx / 04A84E | gh:ALIILAPRO |
-| 842 | vmess | CA 🇨🇦 / @Raydikalx / D6B883 | gh:ALIILAPRO |
-| 861 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 1148 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 1310 | vmess | CA 🇨🇦 / @Raydikalx / 157557 | gh:ALIILAPRO |
+| 2365 | vmess | CA 🇨🇦 / @Raydikalx / 948F37 | gh:ALIILAPRO |
+| 2859 | vmess | CA 🇨🇦 / @Raydikalx / CA0C28 | gh:ALIILAPRO |
+| 4655 | vless | 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 16ms | gh:ALIILAPRO |
+| 5884 | vless | 🇩🇪 King 👑 | gh:ALIILAPRO |
+| 6558 | vless | ✅@vmessprotocol | @VmessProtocol |
+| 9352 | vmess | CA 🇨🇦 / @Raydikalx / F65B9D | gh:ALIILAPRO |
+| 9895 | vmess | CA 🇨🇦 / @Raydikalx / 8B8136 | gh:ALIILAPRO |
 
 ## نکات استفاده
 
